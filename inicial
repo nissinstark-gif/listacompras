@@ -1,0 +1,13 @@
+# 1. Crea un repositorio en GitHub
+# 2. Clona tu repo localmente
+git clone https://github.com/tu-usuario/tu-bot-telegram.git
+cd tu-bot-telegram
+
+# 3. Crea la estructura del proyecto
+mkdir api
+# Copia el código que te proporcioné en los archivos correspondientes
+
+# 4. Sube el código
+git add .
+git commit -m "Bot lista supermercado inicial"
+git push origin main
